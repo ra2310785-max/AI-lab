@@ -1,0 +1,18 @@
+Lab 10 Preprocessing Log
+Dataset: Iris (same dataset and target as Lab 9)
+Target: Species
+
+1. Original file kept unchanged as Iris.csv.
+2. Original rows: 150
+3. Original columns: 6
+4. Exact duplicate rows found: 0
+5. Missing values were checked column-wise. No missing values were found in this dataset.
+6. Numeric columns were explicitly converted using pandas.to_numeric(errors='coerce').
+7. Text columns were converted to string and whitespace was stripped.
+8. Duplicate rows were removed only if present; none were found.
+9. Missing values would be filled with median for numeric columns and mode for categorical columns; no filling was needed for this dataset.
+10. Species was retained as readable text and an additional Species_Encoded column was added (setosa=0, versicolor=1, virginica=2).
+11. Processed rows: 150
+12. Processed file: Iris_Processed.csv
+
+No original values were intentionally changed. The raw dataset remains separate.
